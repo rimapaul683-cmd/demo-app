@@ -1,0 +1,16 @@
+<section class="hero-card">
+  <div class="hero-copy">
+    <p class="eyebrow">Angular component </p>
+    <h2>Responsive homepage </h2>
+    <p> One Click Away from Inspiration !.</p>
+    <button type="button" (click)="showMessage()">{{ buttonLabel }}</button>
+  </div>
+
+  <div class="hero-panel" aria-live="polite">
+    <h3>Interactive response</h3>
+    <p *ngIf="isVisible; else emptyState">{{ message }}</p>
+    <ng-template #emptyState>
+      <p class="empty-state">No message yet. Tap the button to see it appear.</p>
+    </ng-template>
+  </div>
+</section>
